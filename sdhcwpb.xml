@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<YealinkIPPhoneDirectory>
+    <!-- Internal extensions -->
+    <DirectoryEntry>
+        <Name>Receptionist 1</Name>
+        <Telephone>101</Telephone>
+    </DirectoryEntry>
+    <DirectoryEntry>
+        <Name>Receptionist 2</Name>
+        <Telephone>102</Telephone>
+    </DirectoryEntry>
+    <DirectoryEntry>
+        <Name>Dustaff P. PA-C</Name>
+        <Telephone>103</Telephone>
+    </DirectoryEntry>
+    <DirectoryEntry>
+        <Name>Alexander P.</Name>
+        <Telephone>106</Telephone>
+    </DirectoryEntry>
+</YealinkIPPhoneDirectory>
